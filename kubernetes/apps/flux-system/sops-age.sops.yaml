@@ -1,0 +1,25 @@
+apiVersion: v1
+kind: Secret
+metadata:
+  name: sops-age
+  namespace: flux-system
+stringData:
+  age.agekey: ENC[AES256_GCM,data:mxvEDjjAt40/Uoe4w4bt6WBLSeKRwFxuyut78SuGIc7zzf1gto9vAsdQuRIhsQQQ+I9Jl+hj+iCkKW8xKZHmEi+uOZT1rzCsG5Y=,iv:7jwbK2BwaelpOdx+PAWo5SXaSR67/LU68jVO6ddQR7w=,tag:Ec55v+U4LKagOPnGDhlMqA==,type:str]
+type: Opaque
+sops:
+  age:
+    - enc: |
+        -----BEGIN AGE ENCRYPTED FILE-----
+        YWdlLWVuY3J5cHRpb24ub3JnL3YxCi0+IFgyNTUxOSBFY3V6Sk9UTVFEdEUwUHhW
+        M09VUnFONUMzM3ZnOEl2NEFTUVJTWGhSWW5VCjQ0Y21jcTRYQUZXdFBQcUo5SzVC
+        OElzSnFBRHpoNExqeUtKZ096R3NrMUUKLS0tIGEvTTJvTVlnMG5TckNVYVFlVTd1
+        REVJWWV4Z1ZCdWhiQ2NabFdhVExzOEkKef5L9DmqJ/k5nvhP5FmqmmnWxOkZvtd7
+        +4DDSR2W6RIGVwt/a11nn/e+aDsWnEGGRpADmL2PKJH+S/DyxOtkgA==
+        -----END AGE ENCRYPTED FILE-----
+      recipient: age18euz0w45hcs9rj20p4w59y3v7lyevf0svv7336hv9ctmq0arkd2q67xmjj
+  encrypted_regex: ^(data|stringData)$
+  lastmodified: "2026-12-27T00:50:47Z"
+  mac: ENC[AES256_GCM,data:onHzBoaBuSlBtAYUTJVTU5uQ2xNyxLXwLsRvRRTmRfG8Kx9IG6KuHdhou1+tF9k09H9xr/JHRFomHRkrMemHa6vw2ob1yGtNhb7lyVquqETSnCoAMXLTzgMPXVyASPZhBzLzFprWfbiHme+pnZ0CJAMLFkgJ57YUgSw+xh5BtP4=,iv:IfXQ4UlVuSrKPqUXjGeIHLcaHwx5hl8HwVLDSWjPPBU=,tag:fT7obfxg9Y2HAQ/8fHZ6Ug==,type:str]
+  mac_only_encrypted: true
+  shamir_threshold: 3
+  version: 3.13.3
